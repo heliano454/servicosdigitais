@@ -1,0 +1,24 @@
+
+{
+  "headline": "UNITV",
+  "menu": [
+    {
+      "icon": "apps",
+      "label": "UNITV",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,3",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "UNITV PARA ANDROID",
+            "action": "link:window:https://abre.ai/syTP"
+          }
+        ]
+      }
+    }
+  ]
+}
